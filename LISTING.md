@@ -42,6 +42,7 @@ Turn features On/Off right from a linked card on your Trello board. You can also
 * Turn features On / Off right from the card.
 * Edit your feature flags from the Trello card and add Targeting Rules with User, Segment, or Prerequisite Conditions to them.
 * Add Percentage Rules to your Feature Flags or Targeting Rules.
+* Propose or schedule Feature Flag changes with the [Approval Flow & Scheduled Changes](https://configcat.com/docs/change-requests/) feature.
 
 ## Need help?
 
